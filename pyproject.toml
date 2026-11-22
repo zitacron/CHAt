@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zitacron-chat"
+version = "0.1.0"
+description = "CHAt-MaxBnd block-routed attention for single-token decode"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.5"]
+
+[project.optional-dependencies]
+cuda = ["triton>=3.5"]
+
+[tool.setuptools.packages.find]
+include = ["chat_attention"]
